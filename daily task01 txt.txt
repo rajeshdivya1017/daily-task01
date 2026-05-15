@@ -1,0 +1,33 @@
+DISCRIPTION:
+
+This project is a responsive Student Registration Form developed by using HTML, CSS, and JavaScript.
+
+OBJECTIVE:
+The main objective of this project is to collect student details and validate the inputs before the submission of the requirments.
+
+Features implemented in this project:
+
+* First Name, Last Name, Email, Phone Number, Course, Password, and Confirm Password fields
+* Empty field validation
+* Email format validation using Regular Expressions
+* Phone number validation 
+* Password and Confirm Password matching validation
+* Success message displayed after successful registration
+* Reset button to clear the form
+* Responsive and user-friendly UI design
+* Local Storage used to store student data in the browser
+
+SIMPLE UNDERSTAND:
+
+HTML was used to create the structure of the form, 
+CSS was used for styling and responsive design, and 
+JavaScript was used for form validation and Local Storage functionality.
+
+This project helped in understanding:
+
+* DOM Manipulation
+* Form Validation
+* Event Handling
+* Local Storage
+* Responsive Web Design
+* Basic Frontend Development Concepts
