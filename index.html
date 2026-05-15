@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Registration Form</title>
+  <link rel="stylesheet" href="Style.css">
+</head>
+<body>
+
+<div class="container">
+
+<form id="registrationForm">
+
+<h2>STUDENT REGISTRATION FORM</h2>
+
+<div class="input-group">
+<label>FIRST NAME</label>
+<input type="text" id="firstname" placeholder="Enter your first name">
+<small class="error"></small>
+</div>
+
+<div class="input-group">
+<label>LAST NAME</label>
+<input type="text" id="lastname" placeholder="Enter your last name">
+<small class="error"></small>
+</div>
+
+<div class="input-group">
+<label>E-Mail</label>
+<input type="email" id="email" placeholder="Enter your email">
+<small class="error"></small>
+</div>
+
+<div class="input-group">
+<label>PHONE NUMBER</label>
+<input type="text" id="phoneNumber" placeholder="Enter your phone number">
+<small class="error"></small>
+</div>
+
+<div class="input-group">
+<label>COURSES</label>
+<select id="course">
+<option value="">Select Course</option>
+<option>BE-MECH</option>
+<option>BE-CIVIL</option>
+<option>BE-EEE</option>
+<option>BE-ECE</option>
+<option>BE-CSE</option>
+<option>BTECH-BIO</option>
+<option>BTECH-IT</option>
+<option>BTECH-ARCH</option>
+</select>
+<small class="error"></small>
+</div>
+
+<div class="input-group">
+<label>PASSWORD</label>
+<input type="password" id="password" placeholder="Enter your password">
+<small class="error"></small>
+</div>
+
+<div class="input-group">
+<label>CONFIRM PASSWORD</label>
+<input type="password" id="confirmPassword" placeholder="Confirm password">
+<small class="error"></small>
+</div>
+
+<div class="button-group">
+<button type="submit">REGISTER</button>
+<button type="reset">RESET</button>
+</div>
+
+<p id="successMessage"></p>
+
+</form>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
